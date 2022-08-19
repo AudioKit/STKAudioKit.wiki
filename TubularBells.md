@@ -1,6 +1,6 @@
 # TubularBells
 
-STK Tubuluar Bells
+STK Tubular Bells
 
 ``` swift
 public class TubularBells: STKBase 

@@ -124,12 +124,12 @@ A penny rattling around a mug
 case pennyInMug = 13
 ```
 
-### `nickleInMug`
+### `nickelInMug`
 
-A nickle rattling around a mug
+A nickel rattling around a mug
 
 ``` swift
-case nickleInMug = 14
+case nickelInMug = 14
 ```
 
 ### `dimeInMug`

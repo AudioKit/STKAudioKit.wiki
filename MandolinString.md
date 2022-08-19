@@ -1,6 +1,6 @@
 # MandolinString
 
-STK Mandole
+STK Mandolin
 
 ``` swift
 public class MandolinString: STKBase 

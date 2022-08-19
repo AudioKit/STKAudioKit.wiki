@@ -7,12 +7,12 @@
   - [Flute](./Flute):
     STK Flute
   - [MandolinString](./MandolinString):
-    STK Mandole
+    STK Mandolin
   - [RhodesPianoKey](./RhodesPianoKey):
     STK Rhodes Piano
   - [Shaker](./Shaker):
     STK Shaker
   - [TubularBells](./TubularBells):
-    STK Tubuluar Bells
+    STK Tubular Bells
   - [ShakerType](./ShakerType):
     Type of shaker to use
