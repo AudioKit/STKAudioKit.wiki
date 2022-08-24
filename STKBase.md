@@ -3,7 +3,7 @@
 Superclass for STK physical models, do not use directly
 
 ``` swift
-public class STKBase: Node, MIDITriggerable  
+public class STKBase: Node, MIDITriggerable 
 ```
 
 ## Inheritance

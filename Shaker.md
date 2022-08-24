@@ -27,7 +27,7 @@ public init()
 Trigger the sound with a set of parameters
 
 ``` swift
-public func trigger(type: ShakerType, amplitude: Double = 0.5) 
+func trigger(type: ShakerType, amplitude: Double = 0.5) 
 ```
 
 #### Parameters
